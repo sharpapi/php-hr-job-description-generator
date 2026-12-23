@@ -113,6 +113,20 @@ try {
 ```
 ---
 
+## Links
+
+Learn more about the [Job Description Generator API](https://sharpapi.com/en/catalog/ai/hr-tech/job-description-generator) on SharpAPI.com.
+
+Related APIs on SharpAPI.com:
+
+- [Related Job Positions Generator API](https://sharpapi.com/en/catalog/ai/hr-tech/related-job-positions-generator)
+- [Related Skills Generator API](https://sharpapi.com/en/catalog/ai/hr-tech/related-skills-generator)
+- [Resume/CV Job Match Score API](https://sharpapi.com/en/catalog/ai/hr-tech/resume-cv-job-match-score)
+
+SharpAPI is a product of [A2Z WEB PTE. LTD.](https://a2zweb.co/).
+
+---
+
 ## Changelog
 
 Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.
